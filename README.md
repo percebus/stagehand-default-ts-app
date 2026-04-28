@@ -1,2 +1,3 @@
 # stagehand-default-ts-app
-`npx create-browser-app`
+
+Default `stagehand` app.
